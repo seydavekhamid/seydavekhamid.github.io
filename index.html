@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<title>Şeyda ve Khamid nişan davetiyesi</title>
+<meta name="claude:search" content="Bir nişan töreni için tek sayfalık dijital davetiye. Ziyaretçi aşağı kaydırarak tarihi, geri sayımı ve mekânı bento düzeninde kartlarda görür. Katılacağını bildirip kişi sayısını yazabilir, ortak çalma listesine şarkı ekleyebilir ve çektiği fotoğrafları yükleyebilir. Kırık beyaz kâğıt zemin, nar kırmızısı kurdele vurgusu, Bodoni başlıklar. Online davetiye, e-davetiye, LCV sayfası olarak da bilinir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Düzen fikri: kâğıt üstüne serilmiş bento kartları, hepsini bağlayan tek bir nar kırmızısı kurdele. */
+:root{
+  --kagit:#F6F3ED;
+  --kart:#FFFDFA;
+  --murekkep:#1B1915;
+  --silik:#6B6256;
+  --kurdele:#A4193D;
+  --cizgi:#E2DACC;
+  --golge:0 1px 2px rgba(27,25,21,.04), 0 8px 24px -16px rgba(27,25,21,.18);
+  --display:"Bodoni Moda", "Didot", Georgia, serif;
+  --govde:"Jost", "Avenir Next", "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--kagit);
+  color:var(--murekkep);
+  font-family:var(--govde);
+  font-weight:300;
+  font-size:16px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";
+  position:fixed; inset:0; pointer-events:none; z-index:0;
+  background-image:radial-gradient(circle at 1px 1px, rgba(27,25,21,.055) 1px, transparent 0);
+  background-size:22px 22px;
+  opacity:.6;
+}
+.sayfa{position:relative; z-index:1; max-width:1100px; margin:0 auto; padding:0 20px 80px}
+
+/* ---------- ortak ---------- */
+h1,h2,h3{font-family:var(--display); font-weight:400; margin:0; text-wrap:balance; letter-spacing:.01em}
+.eyebrow{
+  font-family:var(--govde); font-size:11px; font-weight:500;
+  letter-spacing:.22em; text-transform:uppercase; color:var(--kurdele);
+  display:flex; align-items:center; gap:12px; margin:0 0 18px;
+}
+.eyebrow::after{content:""; flex:1; height:1px; background:var(--cizgi)}
+.bolum{padding:64px 0 0}
+.not{font-size:13px; color:var(--silik); line-height:1.5}
+a{color:var(--kurdele)}
+:focus-visible{outline:2px solid var(--kurdele); outline-offset:3px; border-radius:4px}
+
+/* ---------- hero ---------- */
+.hero{padding:72px 0 8px; text-align:center}
+.hero .ust{font-size:11px; letter-spacing:.3em; text-transform:uppercase; color:var(--silik); margin:0 0 28px}
+.isimler{
+  font-family:var(--display);
+  font-size:clamp(3.2rem, 13vw, 7.5rem);
+  line-height:.94; margin:0;
+}
+.isimler .ve{
+  display:block; font-style:italic; font-size:.34em; color:var(--kurdele);
+  margin:.12em 0; letter-spacing:.02em;
+}
+.soyadlar{
+  margin:18px 0 0; font-size:12px; font-weight:400;
+  letter-spacing:.26em; text-transform:uppercase; color:var(--silik);
+}
+.kurdele-svg{display:block; margin:30px auto 26px; width:min(260px,70%); height:auto; color:var(--kurdele)}
+.hero .tarih{
+  font-size:13px; letter-spacing:.18em; text-transform:uppercase; color:var(--murekkep);
+  display:flex; flex-wrap:wrap; justify-content:center; gap:6px 14px; margin:0;
+}
+.hero .tarih span{white-space:nowrap}
+.hero .tarih span+span::before{content:"·"; color:var(--kurdele); margin-right:14px}
+.kaydir{margin:44px 0 0; font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--silik)}
+.kaydir svg{display:block; margin:10px auto 0; color:var(--kurdele); animation:inin 2.4s ease-in-out infinite}
+@keyframes inin{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+
+/* ---------- bento ---------- */
+.bento{display:grid; grid-template-columns:repeat(4,1fr); gap:14px}
+.kutu{
+  background:var(--kart); border:1px solid var(--cizgi); border-radius:14px;
+  padding:24px; box-shadow:var(--golge); min-width:0;
+  display:flex; flex-direction:column; gap:10px;
+}
+.kutu h3{font-size:1.35rem}
+.kutu .etiket{font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--silik)}
+.g2{grid-column:span 2} .g3{grid-column:span 3} .g4{grid-column:span 4}
+.koyu{background:var(--murekkep); color:var(--kagit); border-color:var(--murekkep)}
+.koyu .etiket{color:#A9A094}
+.vurgu{background:var(--kurdele); color:#FFF6F1; border-color:var(--kurdele)}
+.vurgu .etiket{color:#F0C4CE}
+
+/* geri sayım */
+.sayac{display:flex; gap:22px; flex-wrap:wrap; font-variant-numeric:tabular-nums}
+.sayac div{display:flex; flex-direction:column}
+.sayac b{font-family:var(--display); font-size:clamp(2rem,6vw,3rem); font-weight:400; line-height:1}
+.sayac small{font-size:10px; letter-spacing:.18em; text-transform:uppercase; opacity:.75; margin-top:6px}
+
+/* tarih kartı */
+.gun{font-family:var(--display); font-size:4.2rem; line-height:.9; font-weight:400}
+.ay{font-size:12px; letter-spacing:.24em; text-transform:uppercase}
+
+/* mekân */
+.mekan-icerik{display:flex; justify-content:space-between; align-items:flex-end; gap:18px; flex-wrap:wrap}
+.mekan-icerik a{white-space:nowrap}
+
+/* program */
+.program{list-style:none; margin:0; padding:0; display:flex; flex-direction:column}
+.program li{display:flex; gap:16px; padding:9px 0; border-top:1px solid var(--cizgi); align-items:baseline}
+.program li:first-child{border-top:0; padding-top:0}
+.program time{font-variant-numeric:tabular-nums; font-weight:500; color:var(--kurdele); min-width:52px}
+
+/* ---------- fotoğraf ızgarası ---------- */
+.galeri{display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:140px; gap:14px}
+.kare{
+  border:1px solid var(--cizgi); border-radius:14px; overflow:hidden; position:relative;
+  background:
+    repeating-linear-gradient(135deg, rgba(164,25,61,.05) 0 10px, transparent 10px 20px),
+    var(--kart);
+  display:flex; align-items:center; justify-content:center;
+  color:var(--silik); font-size:11px; letter-spacing:.18em; text-transform:uppercase;
+}
+.kare.y2{grid-row:span 2} .kare.x2{grid-column:span 2}
+.kare img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover}
+
+/* ---------- formlar ---------- */
+.alan{display:flex; flex-direction:column; gap:6px; min-width:0}
+.alan label{font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--silik)}
+input[type=text], input[type=number], textarea, select{
+  font-family:var(--govde); font-size:15px; font-weight:300; color:var(--murekkep);
+  background:var(--kagit); border:1px solid var(--cizgi); border-radius:9px;
+  padding:11px 13px; width:100%;
+}
+textarea{resize:vertical; min-height:68px}
+.satir{display:flex; gap:12px; flex-wrap:wrap}
+.satir>*{flex:1 1 150px}
+button{
+  font-family:var(--govde); font-size:13px; font-weight:500; letter-spacing:.1em; text-transform:uppercase;
+  background:var(--kurdele); color:#FFF6F1; border:1px solid var(--kurdele);
+  border-radius:999px; padding:12px 24px; cursor:pointer; transition:background .18s, transform .18s;
+}
+button:hover{background:#86132f; transform:translateY(-1px)}
+button.ikincil{background:transparent; color:var(--kurdele)}
+button.ikincil:hover{background:rgba(164,25,61,.07)}
+.secim{display:flex; gap:10px; flex-wrap:wrap}
+.secim label{
+  display:flex; align-items:center; gap:8px; cursor:pointer;
+  border:1px solid var(--cizgi); border-radius:999px; padding:9px 16px;
+  font-size:14px; letter-spacing:0; text-transform:none; color:var(--murekkep);
+  background:var(--kagit);
+}
+.secim input{accent-color:var(--kurdele)}
+.secim label:has(input:checked){border-color:var(--kurdele); background:rgba(164,25,61,.07)}
+
+/* katılım sayacı */
+.buyuk-sayi{font-family:var(--display); font-size:clamp(3.4rem,11vw,5.6rem); line-height:.9; font-variant-numeric:tabular-nums}
+.gelenler{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:8px}
+.gelenler li{
+  background:var(--kagit); border:1px solid var(--cizgi); border-radius:999px;
+  padding:6px 14px; font-size:13.5px;
+}
+.gelenler li b{font-weight:500}
+.gelenler li span{color:var(--silik)}
+
+/* çalma listesi */
+.liste{list-style:none; margin:0; padding:0; display:flex; flex-direction:column}
+.liste li{
+  display:flex; gap:14px; align-items:baseline;
+  padding:11px 0; border-top:1px solid var(--cizgi);
+}
+.liste li:first-child{border-top:0}
+.liste .no{font-variant-numeric:tabular-nums; color:var(--kurdele); font-weight:500; min-width:24px}
+.liste .ad{font-weight:400}
+.liste .sanatci{color:var(--silik); font-size:14px}
+.liste .ekleyen{margin-left:auto; font-size:12px; color:var(--silik); white-space:nowrap}
+
+/* yükleme alanı */
+.birak{
+  border:1.5px dashed var(--cizgi); border-radius:14px; padding:34px 20px; text-align:center;
+  background:var(--kagit); cursor:pointer; transition:border-color .18s, background .18s;
+}
+.birak:hover,.birak.uzerinde{border-color:var(--kurdele); background:rgba(164,25,61,.05)}
+.birak strong{display:block; font-weight:500; margin-bottom:4px}
+.yuklenen{display:grid; grid-template-columns:repeat(auto-fill,minmax(96px,1fr)); gap:10px; margin:0; padding:0; list-style:none}
+.yuklenen li{aspect-ratio:1; border-radius:10px; overflow:hidden; border:1px solid var(--cizgi)}
+.yuklenen img{width:100%; height:100%; object-fit:cover; display:block}
+.bos{color:var(--silik); font-size:14px; margin:0}
+
+/* kapanış */
+.kapanis{text-align:center; padding:72px 0 0}
+.kapanis h2{font-size:clamp(1.8rem,5vw,2.8rem); font-style:italic}
+.kapanis p{color:var(--silik); max-width:46ch; margin:14px auto 0}
+
+/* giriş animasyonu */
+.bolum,.hero>*{animation:belir .7s cubic-bezier(.2,.7,.3,1) both}
+.hero .ust{animation-delay:.05s} .isimler{animation-delay:.14s} .soyadlar{animation-delay:.2s}
+.kurdele-svg{animation-delay:.26s} .hero .tarih{animation-delay:.36s} .kaydir{animation-delay:.46s}
+@keyframes belir{from{opacity:0; transform:translateY(14px)} to{opacity:1; transform:none}}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none !important; transition:none !important}
+}
+
+/* dar ekranlar */
+@media (max-width:860px){
+  .bento,.galeri{grid-template-columns:repeat(2,1fr)}
+  .g3,.g4{grid-column:span 2}
+  .galeri{grid-auto-rows:120px}
+}
+@media (max-width:460px){
+  .bento{grid-template-columns:1fr}
+  .g2,.g3,.g4{grid-column:span 1}
+  .kutu{padding:20px}
+}
+</style>
+</head>
+<body>
+<div class="sayfa">
+
+  <header class="hero">
+    <p class="ust">Nişan davetiyesi</p>
+    <h1 class="isimler">Şeyda<span class="ve">ve</span>Khamid</h1>
+    <p class="soyadlar">Akın · Chelogidze</p>
+    <svg class="kurdele-svg" viewBox="0 0 260 40" fill="none" aria-hidden="true">
+      <path d="M2 20h88" stroke="currentColor" stroke-width="1"/>
+      <path d="M170 20h88" stroke="currentColor" stroke-width="1"/>
+      <path d="M130 12c-14-14-30-6-26 4 3 8 18 9 26-4zm0 0c14-14 30-6 26 4-3 8-18 9-26-4z" stroke="currentColor" stroke-width="1.2"/>
+      <path d="M130 16c-6 10-14 16-20 22m20-22c6 10 14 16 20 22" stroke="currentColor" stroke-width="1.2"/>
+    </svg>
+    <p class="tarih"><span>23 Ocak 2027</span><span>Cumartesi</span><span>19.00</span></p>
+    <p class="kaydir">Kaydırın
+      <svg width="16" height="22" viewBox="0 0 16 22" fill="none" aria-hidden="true">
+        <path d="M8 1v18m0 0l-6-6m6 6l6-6" stroke="currentColor" stroke-width="1.2"/>
+      </svg>
+    </p>
+  </header>
+
+  <section class="bolum" aria-labelledby="b-detay">
+    <p class="eyebrow" id="b-detay">Detaylar</p>
+    <div class="bento">
+
+      <div class="kutu koyu g2">
+        <span class="etiket">Kalan süre</span>
+        <div class="sayac" id="sayac">
+          <div><b id="s-gun">—</b><small>gün</small></div>
+          <div><b id="s-saat">—</b><small>saat</small></div>
+          <div><b id="s-dakika">—</b><small>dakika</small></div>
+          <div><b id="s-saniye">—</b><small>saniye</small></div>
+        </div>
+      </div>
+
+      <div class="kutu">
+        <span class="etiket">Tarih</span>
+        <div><span class="gun">23</span></div>
+        <div class="ay">Ocak 2027 · Cumartesi</div>
+      </div>
+
+      <div class="kutu vurgu">
+        <span class="etiket">Saat</span>
+        <h3 style="font-size:2.6rem">19.00</h3>
+        <div class="not" style="color:#F0C4CE">Ayaküstü kokteyl düzeni</div>
+      </div>
+
+      <div class="kutu g4">
+        <span class="etiket">Mekân</span>
+        <div class="mekan-icerik">
+          <div>
+            <h3>Las Meninas</h3>
+            <p class="not" style="margin:6px 0 0">Hüseyin Bilgin, Şelale, 21. Cd. Apt No: 56<br>07210 Kepez / Antalya</p>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Las+Meninas+21.+Cd+No+56+Kepez+Antalya">Yol tarifi al &rarr;</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="bolum" aria-labelledby="b-foto">
+    <p class="eyebrow" id="b-foto">Bizden kareler</p>
+    <div class="galeri">
+      <div class="kare x2 y2">Fotoğraf 1</div>
+      <div class="kare">Fotoğraf 2</div>
+      <div class="kare">Fotoğraf 3</div>
+      <div class="kare y2">Fotoğraf 4</div>
+      <div class="kare">Fotoğraf 5</div>
+      <div class="kare">Fotoğraf 6</div>
+    </div>
+    <p class="not" style="margin-top:12px">Buraya kendi fotoğraflarınız gelecek.</p>
+  </section>
+
+  <section class="bolum" aria-labelledby="b-katilim">
+    <p class="eyebrow" id="b-katilim">Katılım</p>
+    <div class="bento">
+
+      <div class="kutu koyu g2">
+        <span class="etiket">Şu ana kadar</span>
+        <div><span class="buyuk-sayi" id="toplam-kisi">0</span></div>
+        <div class="not" style="color:#A9A094">kişi geleceğini bildirdi · <span id="toplam-yanit">0</span> yanıt</div>
+      </div>
+
+      <form class="kutu g2" id="rsvp-form">
+        <span class="etiket">Bize haber verin</span>
+        <div class="alan">
+          <label for="rsvp-ad">Ad soyad</label>
+          <input type="text" id="rsvp-ad" name="rsvp-ad" required autocomplete="off" placeholder="Zeynep Kaya">
+        </div>
+        <div class="secim" role="radiogroup" aria-label="Katılım durumu">
+          <label><input type="radio" name="rsvp-durum" id="rsvp-durum-evet" value="evet" checked> Geliyorum</label>
+          <label><input type="radio" name="rsvp-durum" id="rsvp-durum-hayir" value="hayir"> Gelemiyorum</label>
+        </div>
+        <div class="satir">
+          <div class="alan">
+            <label for="rsvp-kisi">Kaç kişi</label>
+            <input type="number" id="rsvp-kisi" name="rsvp-kisi" min="1" max="10" value="1">
+          </div>
+          <div class="alan">
+            <label for="rsvp-not">Not (isteğe bağlı)</label>
+            <input type="text" id="rsvp-not" name="rsvp-not" autocomplete="off" placeholder="Bir şey iletmek isterseniz">
+          </div>
+        </div>
+        <div><button type="submit">Yanıtımı gönder</button></div>
+        <p class="not" id="rsvp-mesaj" role="status"></p>
+      </form>
+
+      <div class="kutu g4">
+        <span class="etiket">Gelenler</span>
+        <ul class="gelenler" id="gelenler-liste"></ul>
+        <p class="bos" id="gelenler-bos">Henüz kimse yanıtlamadı. İlk siz olun.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="bolum" aria-labelledby="b-muzik">
+    <p class="eyebrow" id="b-muzik">Çalma listesi</p>
+    <div class="bento">
+
+      <form class="kutu g2" id="muzik-form">
+        <span class="etiket">Şarkı isteyin</span>
+        <h3>O gece ne dinleyelim?</h3>
+        <p class="not">Eklediğiniz şarkılar doğrudan listeye düşer, DJ aynı listeden çalar.</p>
+        <div class="alan">
+          <label for="muzik-sarki">Şarkı</label>
+          <input type="text" id="muzik-sarki" name="muzik-sarki" required autocomplete="off" placeholder="Bir Derdim Var">
+        </div>
+        <div class="satir">
+          <div class="alan">
+            <label for="muzik-sanatci">Sanatçı</label>
+            <input type="text" id="muzik-sanatci" name="muzik-sanatci" autocomplete="off" placeholder="Mor ve Ötesi">
+          </div>
+          <div class="alan">
+            <label for="muzik-kim">Adınız</label>
+            <input type="text" id="muzik-kim" name="muzik-kim" autocomplete="off" placeholder="Zeynep">
+          </div>
+        </div>
+        <div><button type="submit" class="ikincil">Listeye ekle</button></div>
+        <p class="not" id="muzik-mesaj" role="status"></p>
+      </form>
+
+      <div class="kutu g2">
+        <span class="etiket">Listede <span id="muzik-sayi">0</span> şarkı</span>
+        <ul class="liste" id="muzik-liste"></ul>
+        <p class="bos" id="muzik-bos">Liste boş. İlk şarkıyı siz ekleyin.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="bolum" aria-labelledby="b-yukleme">
+    <p class="eyebrow" id="b-yukleme">Çektikleriniz</p>
+    <div class="kutu g4">
+      <h3>Fotoğraflarınızı buraya bırakın</h3>
+      <p class="not">O gece çektiğiniz kareleri yükleyin, hepsi ortak albümde toplansın.</p>
+      <label class="birak" id="birak-alani" for="foto-girdi">
+        <strong>Fotoğraf seçin veya sürükleyip bırakın</strong>
+        <span class="not">JPG veya PNG · birden fazla seçebilirsiniz</span>
+      </label>
+      <input type="file" id="foto-girdi" accept="image/*" multiple hidden>
+      <p class="not" id="yukleme-mesaj" role="status"></p>
+      <ul class="yuklenen" id="yuklenen-liste"></ul>
+      <p class="bos" id="yuklenen-bos">Henüz fotoğraf yüklenmedi.</p>
+    </div>
+  </section>
+
+  <footer class="kapanis">
+    <svg class="kurdele-svg" viewBox="0 0 260 40" fill="none" aria-hidden="true">
+      <path d="M2 20h100" stroke="currentColor" stroke-width="1"/>
+      <path d="M158 20h100" stroke="currentColor" stroke-width="1"/>
+      <circle cx="130" cy="20" r="7" stroke="currentColor" stroke-width="1.2"/>
+    </svg>
+    <h2>Sizi aramızda görmek isteriz</h2>
+    <p>Şeyda &amp; Khamid · 23 Ocak 2027</p>
+  </footer>
+
+</div>
+
+<script src="davetiye.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
